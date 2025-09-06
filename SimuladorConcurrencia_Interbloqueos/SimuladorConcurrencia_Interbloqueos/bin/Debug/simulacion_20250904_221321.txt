@@ -1,0 +1,37 @@
+=== Simulación de Concurrencia ===
+Fecha: 4/9/2025 22:13:21
+Modo de simulación: Normal
+Concurrencia: Semáforo
+Ciclos ejecutados: 6
+Duración: 6.36 segundos
+
+Eventos:
+----------------------------------
+P0 → Pensando
+P3 → Pensando
+P2 → Pensando
+P4 → Pensando
+P1 → Pensando
+P1 → Comiendo
+P3 → Comiendo
+P3 → Pensando
+P1 → Pensando
+P0 → Comiendo
+P2 → Comiendo
+P1 → Pensando
+P3 → Pensando
+P0 → Pensando
+P2 → Pensando
+P4 → Comiendo
+P1 → Comiendo
+P2 → Pensando
+P0 → Pensando
+P1 → Pensando
+P4 → Pensando
+P0 → Comiendo
+P3 → Comiendo
+P1 → Pensando
+P4 → Pensando
+→ Simulación pausada por el usuario
+P3 → Interrumpido
+P0 → Interrumpido
